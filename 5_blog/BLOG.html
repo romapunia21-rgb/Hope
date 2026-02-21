@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/8cd8539bf8.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    * {
+        /* border: 1px solid blue; */
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+     .logo_img {
+        width: 100%;
+    }
+    header {
+        width: 100%;
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        margin-top: 10px;
+        top: 0;
+        z-index: 100;
+    }
+    .navbar {
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .navbar-ul {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .navbar .logo {
+        width: 30%;
+        max-width: 150px;
+    }
+    .navbar .logo .logo_img {
+        filter: invert(1);
+    }
+    .navlink {
+        width: 45%;
+    }
+    .navbar-ul .navbar-ul-li {
+        list-style: none;
+        color: rebeccapurple;
+        font-size: 20px;
+        position: relative;
+        padding: 10px 7px;
+        cursor: pointer;
+    }
+    .navbar-ul .navbar-ul-li a {
+                color: rebeccapurple;
+
+        text-decoration: none;
+    }
+     .DONATE_BUTTON{
+        width: 100px;
+        height: 40px;
+        border-radius: 6px;
+    }
+    @media screen and (min-width:768px) {
+        .hamburg {
+            display: none;
+        }
+    }
+    @media screen and (max-width:768px) {
+        .navlink {
+            display: none;
+        }
+        .hamburg {
+            display: block;
+            color: black;
+             width: 80px;
+            height: 30px;
+        }
+        .DONATE_BUTTON{
+            display: none;
+        }
+    }
+    .blog_main_img {
+        height: 350px;
+        background-image: url(image/page-title-bg.jpg);
+    }
+
+    .aboutblog {
+        height: 350px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 50px;
+        color: white;
+    }
+
+    body {
+        background-color: #f3f5f7;
+    }
+
+    .main_blog {
+        display: grid;
+        grid-template-columns: 67% 31%;
+        gap: 2%;
+        justify-content: center;
+    }
+
+    .blog1 {
+        display: grid;
+        /* background-color: red; */
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .blog_img {
+        width: 100%;
+    }
+
+    .blog1_image1_h1 a {
+        color: black;
+    }
+
+    .card {
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        /* justify-content: space-around; */
+        align-items: center;
+    }
+
+    .card-content {
+        width: 80%;
+    }
+
+    .card_content_a {
+        line-height: 2;
+    }
+
+    a {
+        text-decoration: none;
+        color: black;
+    }
+
+    a:hover {
+        color: yellow;
+    }
+
+    .card_content_h2 {
+        font-size: 30px;
+    }
+
+    .card_content_h2 a {
+        color: black;
+    }
+
+    .card-content p {
+        font-size: 20px;
+        word-spacing: 8px;
+    }
+
+    .Continue {
+        line-height: 3;
+    }
+
+    .blog2 {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .blog2 h2 {
+        width: 90%;
+        font-size: 25px;
+    }
+
+    .heading_anchor {
+        display: flex;
+        gap: 1px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: white;
+    }
+
+    .news {
+        height: 60px;
+        width: 100%;
+        background-color: white;
+        border-bottom: 1px solid;
+        /* text-align: center; */
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 21px;
+        background-color: white;
+    }
+
+    .last {
+        border: none;
+        height: 65px;
+    }
+
+    .news a {
+        width: 90%;
+        color: black;
+    }
+
+    .blog1_img {
+        width: 80%;
+        height: 200px;
+    }
+
+    .news:hover a {
+        color: yellow;
+    }
+
+    .blog2_img {
+        width: 80%;
+        height: 200px;
+    }
+
+    .mainall_img {
+        display: grid;
+        grid-template-columns: 48% 48%;
+        gap: 15px;
+    }
+
+    .popular_post {
+        background-color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .popular_h1,
+    .blogimg {
+        width: 90%;
+    }
+
+    .blogimg span {
+        line-height: 2;
+        font-size: 20px;
+    }
+
+    input {
+        padding: 10px;
+        height: 40px;
+        width: 100%;
+        border-radius: 6px;
+        outline: none;
+        border: none;
+        height: 45px;
+    }
+
+    input::placeholder {
+        font-size: 16px;
+    }
+
+    .self1_img {
+        width: 100%;
+    }
+
+    .insta {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        background-color: white;
+        height: 155px;
+        justify-content: center;
+    }
+
+    .insta h4 {
+        width: 90%;
+        font-size: 23px;
+        font-weight: 700;
+        margin: 0;
+        line-height: 2;
+    }
+
+    .com_p {
+        width: 100%;
+        height: 40px;
+        background: yellow;
+        /* text-align: end; */
+        font-size: 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: orange;
+    }
+
+    .footericons {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .soical_icon {
+        padding: 8px;
+        height: 30px;
+    }
+
+    .soical_icon:hover {
+        color: yellow;
+    }
+
+
+    @media screen and (max-width:768px) {
+        .main_blog {
+            grid-template-columns: 100%;
+            gap: .5%;
+        }
+    }
+
+    @media screen and (max-width:500px) {
+        .mainall_img {
+            grid-template-columns: 100%;
+        }
+    }
+
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 50px auto;
+        width: 90%;
+        height: 50px;
+        background-color: white;
+        position: relative;
+        border-radius: 25px;
+        gap: 10px;
+    }
+
+    .circle:hover {
+        width: 30px;
+        height: 30px;
+        background-color: yellow;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+    }
+
+    .circle2:hover {
+        background-color: yellow;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+
+    }
+
+    .arow {
+        position: absolute;
+        right: 20px;
+        font-size: 20px;
+        color: gray;
+    }
+
+    .main_footer {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .footer {
+        height: 110px;
+        width: 185px;
+    }
+
+    a:hover {
+        color: yellow;
+    }
+    .footericons {
+        display: flex;
+        gap: 10px;
+    }
+    .social_icons {
+        padding: 10px;
+        height: 35px;
+        width: 35px;
+    }
+    .social_icons:hover {
+        color: yellow;
+    }
+    li {
+        list-style-type: none;
+        display: block;
+    }
+    a {
+        text-decoration: none;
+        color: black;
+    }
+    .footer_bottom {
+        text-align: center;
+    }
+</style>
+
+<body>
+      <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img class="logo_img" src="/5_blog/image/bottom-logo.png" alt="">
+            </div>
+            <div class="navlink">
+                <ul class="navbar-ul">
+                    <li class="navbar-ul-li"><a href="/index.html">Home</a></li>
+                    <li class="navbar-ul-li"><a href="/2_ABOUT HOPE/about.html">About hope</a></li>
+                    <li class="navbar-ul-li"><a href="/3_GALLERY/gallery.html">Gallery</a></li>
+                    <li class="navbar-ul-li"><a href="/4_PAGES/VOLUNTER/VOLUNTER.html">Pages</a></li>
+                    <li class="navbar-ul-li"><a href="/5_blog/BLOG.html">Blog</a></li>
+                    <li class="navbar-ul-li"><a href="/6_CAUSES/CAUSES.html">Causes</a></li>
+                    <li class="navbar-ul-li"><a href="/7_CONTACT/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="hamburg">
+                <a href=""> <i class="fa-solid fa-bars hamburger"></i></a>
+                 <button class="DONATE_BUTTON">Donate</button>
+            </div>
+        </nav>
+    </header>
+    <section class="BLOG">
+        <div class="blog_main_img">
+            <div class="aboutblog">
+                <h1>Blog</h1>
+            </div>
+        </div>
+    </section>
+    <section class="BLOG">
+        <div class="main_blog">
+            <div class="blog1">
+                <div>
+                    <img class="blog_img" src="image/blog-09_medium.jpg" alt="">
+                    <div class="blog1_image">
+                        <a href="">hope</a>
+                        <h1 class="blog1_image1_h1"><a href="BLOG.html">Building clean-water system for rural poor</a></h1>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+                            laboris nisi ut aliquip ex ea commodo consequat duis aute.</p>
+                        <a href="BLOG.html">Continue Reading</a>
+                    </div>
+                </div>
+                <div class="mainall_img">
+                    <div class="card">
+                        <img class="blog1_img" src="image/blog-15_thumbnail.jpg" alt="">
+                        <div class="card-content">
+                            <a class="card_content_a" href="BLOG.html">hope</a>
+                            <h2 class="card_content_h2"><a href="">Self motivation how to keep yourself</a></h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut
+                                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco
+                                laboris nisi ut aliquip ex ea commodo consequat duis aute.</p>
+                            <a class="Continue" href="BLOG.html">Continue Reading</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img class="blog2_img" src="image/blog-12_thumbnail.jpg" alt="">
+                        <div class="card-content">
+                            <a class="card_content_a" href="BLOG.html">hope</a>
+                            <h2><a class="card_content_h2" href="">Deciphering marketing lingo for small</a></h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut
+                                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco
+                                laboris nisi ut aliquip ex ea commodo consequat duis aute.</p>
+                            <a class="Continue" href="BLOG.html">Continue Reading</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img class="blog1_img" src="image/blog-14_thumbnail.jpg" alt="">
+                        <div class="card-content">
+                            <a class="card_content_a" href="BLOG.html">hope</a>
+                            <h2><a class="card_content_h2" href="">Business Cards Does Your Business</a></h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut
+                                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco
+                                laboris nisi ut aliquip ex ea commodo consequat duis aute.</p>
+                            <a class="Continue" href="BLOG.html">Continue Reading</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img class="blog1_img" src="image/blog-11_thumbnail.jpg" alt="">
+                        <div class="card-content">
+                            <a class="card_content_a" href="BLOG.html">hope</a>
+                            <h2><a class="card_content_h2" href="">Where To Look For Cheap Brochure</a></h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut
+                                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco
+                                laboris nisi ut aliquip ex ea commodo consequat duis aute.</p>
+                            <a class="Continue" href="BLOG.html">Continue Reading</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img class="blog1_img" src="image/blog-13_thumbnail.jpg" alt="">
+                        <div class="card-content">
+                            <a class="card_content_a" href="BLOG.html">hope</a>
+                            <h2><a class="card_content_h2" href="">Free Philippine Real Estate Ads Forums</a></h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut
+                                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco
+                                laboris nisi ut aliquip ex ea commodo consequat duis aute.</p>
+                            <a class="Continue" href="BLOG.html">Continue Reading</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <img class="blog1_img" src="image/blog-10_thumbnail.jpg" alt="">
+                        <div class="card-content">
+                            <a class="card_content_a" href="BLOG.html">hope</a>
+                            <h2><a class="card_content_h2" href="BLOG.html">First Charity Activity Of This Summer</a></h2>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut
+                                labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                                ullamco
+                                laboris nisi ut aliquip ex ea commodo consequat duis aute.</p>
+                            <a class="Continue" href="BLOG.html">Continue Reading</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="blog2">
+                <div class="input_div">
+                    <input type="search" name="" id="" placeholder="search">
+                </div>
+                <div class="heading_anchor">
+                    <h2>Categories</h2>
+                    <div class="news">
+                        <a href="">News & Updates</a>
+                    </div>
+                    <div class="news">
+                        <a href="">Sites of the Month</a>
+                    </div>
+                    <div class="news">
+                        <a href="">Tips & Tutorials</a>
+                    </div>
+                    <div class="news">
+                        <a href="">Joomla Plugins</a>
+                    </div>
+                    <div class="news">
+                        <a href="">Joomla Security</a>
+                    </div>
+                    <div class="news last">
+                        <a href="">Joomla Templates</a>
+                    </div>
+                </div>
+                <div class="popular_post">
+                    <h1 class="popular_h1">Popular Post</h1>
+                    <div class="blogimg">
+                        <img class="self1_img" src="image/blog-15_thumbnail.jpg" alt="">
+                        <div>
+                            <span>Self motivation how to keep yourself</span>
+                        </div>
+                    </div>
+                    <div class="blogimg">
+                        <img class="self1_img" src="image/blog-14_thumbnail.jpg" alt="">
+                        <div>
+                            <span>Business Cards Does Your Business</span>
+                        </div>
+                    </div>
+                    <div class="blogimg">
+                        <img class="self1_img" src="image/blog-13_thumbnail.jpg" alt="">
+                        <div>
+                            <span>ree Philippine Real Estate Ads Forums</span>
+                        </div>
+                    </div>
+                    <div class="blogimg">
+                        <img class="self1_img" src="image/blog-12_thumbnail.jpg" alt="">
+                        <div>
+                            <span>Deciphering marketing lingo for small</span>
+                        </div>
+                    </div>
+                    <div class="blogimg">
+                        <img class="self1_img" src="image/blog-11_thumbnail.jpg" alt="">
+                        <div>
+                            <span>Where To Look For Cheap Brochure</span>
+                        </div>
+                    </div>
+                    <div class="blogimg">
+                        <img class="self1_img" src="image/blog-10_thumbnail.jpg" alt="">
+                        <div>
+                            <span>First Charity Activity Of This Summer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="insta">
+                    <h1>Instagram Feed</h1>
+                    <p class="com_p">COM_SPPAGEBUILDER_ADDON_INSTAGRAM_ERORR</p>
+                </div>
+                <div class="footericons">
+                    <div class="footer_icons"><a class="anchor_all" href="BLOG.html" target="_blank"><i
+                                class="fa-brands fa-facebook-f soical_icon"></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="BLOG.html" target="_blank"><i
+                                class="fa-brands fa-twitter soical_icon "></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="BLOG.html" target="_blank"><i
+                                class="fa-brands fa-google-plus-g soical_icon"></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="BLOG.html" target="_blank"><i
+                                class="fa-brands fa-instagram soical_icon"></i></a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="BLOG">
+        <div class="container">
+            <div class="circle">1</div>
+            <div class="circle2">2</div>
+            <div class="arow"><a><i class="fa-solid fa-arrow-right"></i></a></div>
+        </div>
+    </section>
+    <section class="BLOG">
+        <div class="main_footer">
+            <div class="footer">
+                <div class="footer_img">
+                    <img src="image/bottom-logo.png" alt="">
+                </div>
+                <div>
+                    <p>212 Saint James Drive,
+                        Lancaster, Pennsylvania,
+                        17670</p>
+                </div>
+            </div>
+            <div class="footer">
+                <div>
+                    <h4>ABOUT US</h4>
+                </div>
+                <div>
+                    <ul>
+                        <li><a class="anchor_all" href="BLOG.html" target="_self" rel="noopener noreferrer">Who We Are</a></li>
+                        <li><a class="anchor_all" href="BLOG.html" target="_self" rel="noopener noreferrer">How We Work</a></li>
+                        <li><a class="anchor_all" href="BLOG.html" target="_self" rel="noopener noreferrer">Financial</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer">
+                <div>
+                    <h4>Your help</h4>
+                </div>
+                <div>
+                    <ul>
+                        <li><a class="anchor_all" href="BLOG.html" target="_self" rel="noopener noreferrer">Leave a
+                                legancy</a></li>
+                        <li><a class="anchor_all" href="BLOG.html" target="_self" rel="noopener noreferrer">Monthly
+                                giving</a></li>
+                        <li><a class="anchor_all" href="BLOG.html" target="_self" rel="noopener noreferrer">One-Time
+                                Donation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer">
+                <div>
+                    <h4>Our Impact</h4>
+                </div>
+                <div>
+                    <ul>
+                        <li><a class="anchor_all" href="BLOG.html" target="_self" rel="noopener noreferrer">Child
+                                Protection</a></li>
+                        <li><a class="anchor_all" href="BLOG.html" target="_self" rel="noopener noreferrer">Clean
+                                Water</a></li>
+                        <li><a class="anchor_all" href="BLOG.html" target="_self" rel="noopener noreferrer">Disaster
+                                Relife</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="footer_icon">
+                    <h4>FOLLOW US</h4>
+                </div>
+                <div class="footericons">
+                    <div class="footer_icons"><a class="anchor_all" href="BLOG.html" target="_blank"><i
+                                class="fa-brands fa-facebook-f soical_icon"></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="BLOG.html" target="_blank"><i
+                                class="fa-brands fa-twitter soical_icon "></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="BLOG.html" target="_blank"><i
+                                class="fa-brands fa-google-plus-g soical_icon"></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="BLOG.html" target="_blank"><i
+                                class="fa-brands fa-instagram soical_icon"></i></a></div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+    <section class="BLOG">
+        <div class="footer_bottom">
+            <p>Copyright &#169 Hope 2025. All Rights Reserved.</p>
+        </div>
+    </section>
+</body>
+
+</html>

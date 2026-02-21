@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/8cd8539bf8.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        /* border: 1px solid blue; */
+    }
+
+    .logo_img {
+        width: 100%;
+    }
+
+    header {
+        width: 100%;
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        margin-top: 10px;
+        top: 0;
+        z-index: 100;
+        color: rebeccapurple;
+    }
+
+    .navbar {
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .navbar-ul {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .navbar .logo {
+        width: 30%;
+        max-width: 150px;
+    }
+
+    .navbar .logo .logo_img {
+        filter: invert(1);
+    }
+
+    .navlink {
+        width: 45%;
+    }
+
+    .navbar-ul .navbar-ul-li {
+        list-style: none;
+                color: rebeccapurple;
+
+        font-size: 20px;
+        position: relative;
+        padding: 10px 7px;
+        cursor: pointer;
+    }
+
+    .navbar-ul .navbar-ul-li a {
+                color: rebeccapurple;
+
+        text-decoration: none;
+    }
+
+    .DONATE_BUTTON {
+        width: 100px;
+        height: 40px;
+        border-radius: 6px;
+    }
+
+    @media screen and (min-width:768px) {
+        .hamburg {
+            display: none;
+        }
+    }
+
+    @media screen and (max-width:768px) {
+        .navlink {
+            display: none;
+        }
+
+        .hamburg {
+            display: block;
+            color: black;
+            width: 80px;
+            height: 30px;
+        }
+
+        .DONATE_BUTTON {
+            display: none;
+        }
+    }
+
+    /* head */
+    .head_img {
+        background-image: url(/1_HOME/images/hope.jpg);
+        height: 500px;
+        background-size: cover;
+        align-content: center;
+    }
+
+    .head {
+        width: 80%;
+    }
+
+    .hope_h1 {
+        font-size: clamp(4rem, -2rem + 12.5vw, 6rem);
+        color: white;
+    }
+
+    .need_para {
+        font-size: clamp(1.3rem, 1rem + 0.625vw, 1.4rem);
+        color: white;
+    }
+
+    .btn_head {
+        display: flex;
+        justify-content: space-between;
+        width: 280px;
+    }
+
+    .bttn {
+        height: 40px;
+        width: 110px;
+        font-size: 1rem;
+        border-radius: 6px;
+    }
+
+    .get_btn:hover {
+        background-color: yellow;
+    }
+
+    .now_btn {
+        background-color: yellow;
+    }
+
+    .now_btn:hover {
+        background-color: black;
+        color: white;
+    }
+
+    .anchor_get {
+        text-decoration: none;
+    }
+
+    @media screen and (max-width:768px) {
+        .head {
+            width: 94%;
+        }
+    }
+
+    .imge {
+        display: flex;
+        justify-content: space-evenly;
+        gap: 15px;
+        flex-wrap: wrap;
+        padding: 15px;
+    }
+
+    .main_imge,
+    .imge1 {
+        height: 150px;
+        width: 140px;
+    }
+
+    .main_content {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .main_header {
+        width: 400px;
+    }
+
+    .main_header1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        padding: 5px;
+    }
+
+    .span_what {
+        color: rgb(219, 219, 5);
+    }
+
+    .about {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: center;
+        gap: 5px;
+    }
+
+    .btn_know {
+        color: white;
+        background-color: black;
+        border-radius: 3px;
+        height: 30px;
+    }
+
+    .btn_know:hover {
+        background-color: rgb(203, 203, 15);
+    }
+
+    .story_img {
+        width: 180px;
+        /* height: 115px; */
+    }
+
+    .anchor_know {
+        text-decoration: none;
+        color: white;
+    }
+
+    @media screen and (max-width:505px) {
+        .story_img {
+            width: 250px;
+        }
+    }
+
+    .main_charity {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .Charity_section_img {
+        width: 400px;
+        padding: 4px;
+    }
+
+    .Charity_img {
+        width: 400px;
+    }
+
+    .para {
+        padding: 20px;
+    }
+
+    .pb {
+        color: yellow;
+    }
+
+    .Charity_section {
+        width: 400px;
+    }
+
+    .dollerbutton {
+        height: 50px;
+        width: 75px;
+        font-size: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        border-radius: 9px;
+    }
+
+    .dollerbutton:hover {
+        background-color: yellow;
+    }
+
+    .donate {
+        padding: 20px;
+    }
+
+    .donate_btn {
+        font-size: large;
+        background-color: black;
+        height: 45px;
+        width: 120px;
+        color: white;
+        border-radius: 9px;
+        border: none;
+    }
+
+    .d_button {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 20px;
+    }
+
+    .donate_btn:hover {
+        background-color: rgb(187, 187, 20);
+        color: white;
+    }
+
+    .anchor_donate {
+        text-decoration: none;
+        color: white;
+    }
+
+    @media screen and (max-width:500px) {
+        .Charity_img {
+            width: 300px;
+        }
+
+        .Charity_section {
+            width: 300px;
+        }
+    }
+
+    .iframe_vdo {
+        height: 400px;
+        width: 100%;
+    }
+
+    .feature {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .cause {
+        color: yellow;
+    }
+
+    .feature_h1 {
+        font-size: 39px;
+    }
+
+    .cause_main {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .cause_item {
+        width: 280px;
+        padding: 10px;
+    }
+
+    .cause_item:hover {
+        box-shadow: 4px 4px 4px 4px rgb(168, 166, 166);
+    }
+
+    .feature_img {
+        width: 277px;
+    }
+
+    .feature_head {
+        height: 175px;
+        display: flex;
+        justify-content: space-evenly;
+        flex-direction: column;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .anchor_today {
+        text-decoration: none;
+        color: black;
+    }
+
+    .read {
+        a:hover {
+            color: yellow;
+        }
+    }
+
+    .Donation_container {
+        background-image: url(images/home-animated-counter-bg.jpg);
+        background-position: center;
+        background-size: cover;
+        flex-wrap: wrap;
+        display: flex;
+        justify-content: space-between;
+        text-align: center;
+        align-items: center;
+        color: yellow;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .donation_items {
+        height: 90px;
+        width: 120px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        flex-grow: 1;
+    }
+
+    .para_people {
+        color: white;
+    }
+
+    @media screen and (max-width:768px) {
+        .donation_items {
+            height: 120px;
+            width: 200px;
+            font-size: 30px;
+        }
+    }
+
+    .Volunteer {
+        height: 250px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+        background-color: yellow;
+        /* padding: 15px; */
+    }
+
+    .h1_become {
+        font-size: 45px;
+        text-align: center;
+    }
+
+    .life_para {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    .join_btn {
+        height: 35px;
+        width: 100px;
+        border-radius: 10px;
+    }
+
+    .join_btn:hover {
+        background-color: black;
+        color: white;
+    }
+
+    .anchor_vole {
+        text-decoration: none;
+    }
+
+    .main_footer {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .footer {
+        /* height: 110px; */
+        width: 185px;
+    }
+
+    .anchor_all:hover {
+        color: yellow;
+    }
+
+    .footericons {
+        display: flex;
+        gap: 10px;
+    }
+
+    .soical_icon {
+        padding: 8px;
+        height: 35px;
+    }
+
+    .soical_icon:hover {
+        color: yellow;
+    }
+
+    li {
+        list-style-type: none;
+        display: block;
+    }
+
+    .anchor_all {
+        text-decoration: none;
+        color: black;
+    }
+
+    .footer_bottom {
+        text-align: center;
+        font-size: 20px;
+        padding: 15px;
+    }
+</style>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img class="logo_img" src="/1_HOME/images/bottom-logo.png" alt="">
+            </div>
+            <div class="navlink">
+                <ul class="navbar-ul">
+                    <li class="navbar-ul-li"><a href="index.html">Home</a></li>
+                    <li class="navbar-ul-li"><a href="/2_ABOUT HOPE/about.html">About hope</a></li>
+                    <li class="navbar-ul-li"><a href="/3_GALLERY/gallery.html">Gallery</a></li>
+                    <li class="navbar-ul-li"><a href="/4_PAGES/VOLUNTER/VOLUNTER.html">Pages</a></li>
+                    <li class="navbar-ul-li"><a href="/5_blog/BLOG.html">Blog</a></li>
+                    <li class="navbar-ul-li"><a href="/6_CAUSES/CAUSES.html">Causes</a></li>
+                    <li class="navbar-ul-li"><a href="/7_CONTACT/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="hamburg">
+                <a> <i class="fa-solid fa-bars hamburger"></i></a>
+                <button class="DONATE_BUTTON">Donate</button>
+            </div>
+        </nav>
+    </header>
+    <section class="HOME">
+        <div class="head_img">
+            <div class="head">
+                <div class="head_one">
+                    <h1 class="hope_h1">Hope for <br> Humanity</h1>
+                    <p class="need_para">Give A Helping To Those Need IT!</p>
+                </div>
+                <div class="btn_head">
+                    <button class="bttn get_btn"><a class="anchor_get" href="index.html">Get Started</a></button>
+                    <button class="bttn now_btn"><a class="anchor_get" href="index.html">Donate Now</a></button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="HOME">
+        <div class="imge">
+            <div class="main_imge"><img class="imge1" src="/1_HOME/images/client-01.png" alt=""></div>
+            <div class="main_imge"><img class="imge1" src="/1_HOME/images/client-02.png" alt=""></div>
+            <div class="main_imge"><img class="imge1" src="/1_HOME/images/client-03.png" alt=""></div>
+            <div class="main_imge"><img class="imge1" src="/1_HOME/images/client-04.png" alt=""></div>
+        </div>
+    </section>
+    <section class="HOME">
+        <div class=" main_content">
+            <div class="main_header">
+                <h1>Story About <span class="span_what">What We Do</span></h1>
+                <p>Since the very beginning Hope Joomla theme has been about
+                    one thing: improving the lives of others by any means. From design,
+                    solutions and support, everything we do aims to help
+                    those who have limited resources.</p>
+                <button class="btn_know"><a class="anchor_know" href="index.html">Know More</a></button>
+            </div>
+            <div class="main_header main_header1">
+                <div class="about">
+                    <div class="story_img">
+                        <div>
+                            <img src="/1_HOME/images/heart.svg" alt="">
+                        </div>
+                        <div>
+                            <h3>Leave a Legacy</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do</p>
+                        </div>
+                    </div>
+                    <div class="story_img">
+                        <div>
+                            <img src="/1_HOME/images/sponsor-a-child.svg" alt="">
+                        </div>
+                        <div>
+                            <h3>Become a Fundraiser</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about">
+                    <div class="story_img">
+                        <div>
+                            <img src="/1_HOME/images/donate.svg" alt="">
+                        </div>
+                        <div>
+                            <h3>Make Donation</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do</p>
+                        </div>
+                    </div>
+                    <div class="story_img">
+                        <div>
+                            <img src="/1_HOME/images/become-a-volunteer.svg" alt="">
+                        </div>
+                        <div>
+                            <h3>Become A Volunteer</h3>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="HOME">
+        <div class="main_charity">
+            <div class="Charity_section_img">
+                <img class="Charity_img" src="/1_HOME/images/important-event.jpg" alt="">
+            </div>
+            <div class="Charity_section">
+                <div class="Charity ">
+                    <h1>An Important Event
+                        <span class="pb">For Charity</span>
+                    </h1>
+                    <P class="para">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                        incididunt ut labore
+                        et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation</P>
+                </div>
+                <div class="d_button">
+                    <button class="dollerbutton">$10</button>
+                    <button class="dollerbutton">$50</button>
+                    <button class="dollerbutton">$100</button>
+                    <button class="dollerbutton">more</button>
+                </div>
+                <div class="donate">
+                    <button class="donate_btn"><a class="anchor_donate" href="index.html" target="_blank">Donate
+                            Now</a></button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="HOME">
+        <iframe class="iframe_vdo" src="https://www.youtube.com/embed/fDlDl5IEaB8?si=5TYJtZQtxRYE-N-l"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </section>
+    <section class="HOME">
+        <div class="feature">
+            <h2 class="feature_h1">Featured<span class="cause">Causes</span></h2>
+            <p>In just a short amount of time we have already had a staggering and truly heartwarming amount of success.
+            </p>
+        </div>
+    </section>
+    <section class="HOME">
+        <div class="cause_main">
+            <div class="cause_item">
+                <div>
+                    <img class="feature_img" src="/1_HOME/images/blog-01_thumbnail.jpg" alt="">
+                </div>
+                <div class="feature_head">
+                    <h2 class="read"><a class="anchor_today" href="">Many different ways today to find</a></h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor labore.</p>
+                    <div class="read">
+                        <a class="anchor" href="">Read More<i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="cause_item">
+                <div>
+                    <img class="feature_img" src="/1_HOME/images/blog-02_thumbnail.jpg" alt="">
+                </div>
+                <div class="feature_head">
+                    <h2 class="read"><a class="anchor_today" href="">Keep Teachers in the Classroom</a></h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor labore.</p>
+                    <div class="read">
+                        <a class="anchor" href="">Read More<i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="cause_item">
+                <div>
+                    <img class="feature_img" src="/1_HOME/images/blog-03_thumbnail.jpg" alt="">
+                </div>
+                <div class="feature_head">
+                    <h2 class="read"><a class="anchor_today" href="">Raise fund to helping little hands</a></h2>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor labore.</p>
+                    <div class="read">
+                        <a class="anchor" href="">Read More<i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    <section class="HOME">
+        <div class="Donation_container">
+            <div class="donation_items">
+                <h2>$1500k</h2>
+                <p class="para_people">Donation</p>
+            </div>
+            <div class="donation_items">
+                <h2>400+</h2>
+                <p class="para_people">volunteers</p>
+            </div>
+            <div class="donation_items">
+                <h2>7500+</h2>
+                <p class="para_people">people rescued</p>
+            </div>
+            <div class="donation_items">
+                <h2>37k</h2>
+                <p class="para_people">countries</p>
+            </div>
+        </div>
+    </section>
+    <section class="HOME">
+        <div class="Volunteer">
+            <h1 class="h1_become">Become a Volunteer</h1>
+            <p class="life_para">Join us for a better life and beautiful future</p>
+            <div>
+                <button class="join_btn"><a class="anchor_vole" href="index.html">Join us now</a></button>
+            </div>
+        </div>
+    </section>
+    <section class="HOME">
+        <div class="main_footer">
+            <div class="footer">
+                <div class="footer_img">
+                    <img src="/1_HOME/images/bottom-logo.png" alt="">
+                </div>
+                <div>
+                    <p>212 Saint James Drive,
+                        Lancaster, Pennsylvania,
+                        17670</p>
+                </div>
+            </div>
+            <div class="footer">
+                <div>
+                    <h4>ABOUT US</h4>
+                </div>
+                <div>
+                    <ul>
+                        <li><a class="anchor_all" href="index.html" target="_self" rel="noopener noreferrer">Who We
+                                Are</a></li>
+                        <li><a class="anchor_all" href="index.html" target="_self" rel="noopener noreferrer">How We
+                                Work</a></li>
+                        <li><a class="anchor_all" href="index.html" target="_self"
+                                rel="noopener noreferrer">Financial</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer">
+                <div>
+                    <h4>Your help</h4>
+                </div>
+                <div>
+                    <ul>
+                        <li><a class="anchor_all" href="index.html" target="_self" rel="noopener noreferrer">Leave a
+                                legancy</a></li>
+                        <li><a class="anchor_all" href="index.html" target="_self" rel="noopener noreferrer">Monthly
+                                giving</a></li>
+                        <li><a class="anchor_all" href="index.html" target="_self" rel="noopener noreferrer">One-Time
+                                Donation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer">
+                <div>
+                    <h4>Our Impact</h4>
+                </div>
+                <div>
+                    <ul>
+                        <li><a class="anchor_all" href="index.html" target="_self" rel="noopener noreferrer">Child
+                                Protection</a></li>
+                        <li><a class="anchor_all" href="index.html" target="_self" rel="noopener noreferrer">Clean
+                                Water</a></li>
+                        <li><a class="anchor_all" href="index.html" target="_self" rel="noopener noreferrer">Disaster
+                                Relife</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="footer_icon">
+                    <h4>FOLLOW US</h4>
+                </div>
+                <div class="footericons">
+                    <div class="footer_icons"><a class="anchor_all" href="index.html" target="_blank"><i
+                                class="fa-brands fa-facebook-f soical_icon"></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="index.html" target="_blank"><i
+                                class="fa-brands fa-twitter soical_icon "></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="index.html" target="_blank"><i
+                                class="fa-brands fa-google-plus-g soical_icon"></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="index.html" target="_blank"><i
+                                class="fa-brands fa-instagram soical_icon"></i></a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="HOME">
+        <div class="footer_bottom">
+            <p>Copyright &#169 Hope 2025. All Rights Reserved.</p>
+        </div>
+    </section>
+</body>
+
+</html>

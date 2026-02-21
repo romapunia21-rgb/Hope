@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://kit.fontawesome.com/8cd8539bf8.js" crossorigin="anonymous"></script>
+</head>
+<style>
+    * {
+        /* border: 1px solid blue; */
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+     .logo_img {
+        width: 100%;
+    }
+    header {
+        width: 100%;
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        margin-top: 10px;
+        top: 0;
+        z-index: 100;
+    }
+    .navbar {
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .navbar-ul {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .navbar .logo {
+        width: 30%;
+        max-width: 150px;
+    }
+    .navbar .logo .logo_img {
+        filter: invert(1);
+    }
+    .navlink {
+        width: 45%;
+    }
+    .navbar-ul .navbar-ul-li {
+        list-style: none;
+                color: rebeccapurple;
+
+        font-size: 20px;
+        position: relative;
+        padding: 10px 7px;
+        cursor: pointer;
+    }
+    .navbar-ul .navbar-ul-li a {
+               color: rebeccapurple;
+
+        text-decoration: none;
+    }
+     .DONATE_BUTTON{
+        width: 100px;
+        height: 40px;
+        border-radius: 6px;
+    }
+    @media screen and (min-width:768px) {
+        .hamburg {
+            display: none;
+        }
+    }
+    @media screen and (max-width:768px) {
+        .navlink {
+            display: none;
+        }
+        .hamburg {
+            display: block;
+            color: black;
+             width: 80px;
+            height: 30px;
+        }
+        .DONATE_BUTTON{
+            display: none;
+        }
+    }
+    .volunteerimg {
+        height: 350px;
+        background-image: url(IMAGE/page-title-bg.jpg);
+    }
+    .Volunteer_main {
+        height: 350px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 50px;
+        color: white;
+    }
+    .feature_team {
+        text-align: center;
+        padding: 10px;
+    }
+    .cause_volu {
+        color: rgba(246, 210, 7, 0.916);
+    }
+    .team_head {
+        font-size: 40px;
+        color: black;
+    }
+    .team_head_para{
+        color: black;
+    }
+    .vol_main {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 20px;
+    }
+    .vol_item {
+        width: 280px;
+    }
+    .vol_item:hover {
+        box-shadow: 4px 4px 4px 4px rgb(168, 166, 166);
+    }
+    .vol_img {
+        width: 278px;
+    }
+    .vol_head {
+        height: 175px;
+        display: flex;
+        justify-content: space-evenly;
+        flex-direction: column;
+        padding: 5px;
+        gap: 5px;
+    }
+    .footericons {
+        display: flex;
+        gap: 10px;
+    }
+    .soical_icon {
+        padding: 8px;
+        height: 35px;
+        color: black;
+    }
+    .soical_icon:hover {
+        color: yellow;
+    }
+    .vol_header {
+        text-align: center;
+        padding: 15px;
+    }
+    .VOLUNTER_head {
+        color: rgba(217, 217, 20, 0.925);
+    }
+    .become_head {
+        font-size: 50px;
+    }
+    .VOL_PARA {
+        font-size: 20PX;
+    }
+    .Message_btn {
+        background-color: rgba(249, 171, 26, 0.594);
+        height: 50px;
+        width: 150px;
+        border-radius: 7px;
+        font-size: 17px;
+        font-weight: 800;
+    }
+    .Message_btn:hover {
+        color: white;
+        background-color: black;
+    }
+    ::placeholder{
+        position: relative;
+        left: 5px;
+    }
+    .send_us {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        row-gap: 8px;
+    }
+    .input_sub {
+        width: 310px;
+        height: 40px;
+        border-radius: 7px;
+    }
+     .main_footer {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 10px;
+    }
+
+    .footer {
+        /* height: 110px; */
+        width: 185px;
+    }
+
+    .anchor_all:hover {
+        color: yellow;
+    }
+
+    .footericons {
+        display: flex;
+        gap: 10px;
+    }
+
+    .soical_icon {
+        padding: 8px;
+        height: 35px;
+    }
+
+    .soical_icon:hover {
+        color: yellow;
+    }
+    li {
+        list-style-type: none;
+        display: block;
+    }
+    .anchor_all {
+        text-decoration: none;
+        color: black;
+    }
+    .footer_bottom {
+        text-align: center;
+        font-size: 20px;
+        padding: 15px;
+    }
+</style>
+
+<body>
+      <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img class="logo_img" src="/4_PAGES/VOLUNTER/IMAGE/bottom-logo.png" alt="">
+            </div>
+            <div class="navlink">
+                <ul class="navbar-ul">
+                    <li class="navbar-ul-li"><a href="/index.html">Home</a></li>
+                    <li class="navbar-ul-li"><a href="/2_ABOUT HOPE/about.html">About hope</a></li>
+                    <li class="navbar-ul-li"><a href="/3_GALLERY/gallery.html">Gallery</a></li>
+                    <li class="navbar-ul-li"><a href="/4_PAGES/VOLUNTER/VOLUNTER.html">Pages</a></li>
+                    <li class="navbar-ul-li"><a href="/5_blog/BLOG.html">Blog</a></li>
+                    <li class="navbar-ul-li"><a href="/6_CAUSES/CAUSES.html">Causes</a></li>
+                    <li class="navbar-ul-li"><a href="/7_CONTACT/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="hamburg">
+                <a href=""> <i class="fa-solid fa-bars hamburger"></i></a>
+                 <button class="DONATE_BUTTON">Donate</button>
+            </div>
+        </nav>
+    </header>
+    <section class="VOLUNTER">
+        <div class="volunteerimg">
+            <div class="Volunteer_main">
+                <h1>Volunteer</h1>
+            </div>
+        </div>
+    </section>
+    <section class="VOLUNTER">
+        <div class="feature_team">
+            <h2 class="team_head">A Team of <span class="cause_volu">Volunteers</span></h2>
+            <p class="team_head_para">Join our team & get involved! use your creativity and passion to take an active role by fundraising,
+                donation or Volunteer</p>
+        </div>
+    </section>
+    <section class="VOLUNTER">
+        <div class="vol_main">
+            <div class="vol_item">
+                <div>
+                    <img class="vol_img" src="IMAGE/volunteer-01.jpg" alt="">
+                </div>
+                <div class="vol_head">
+                    <h2>Alfred Hogan</h2>
+                    <span>Support Staff</span>
+                    <div class="footericons">
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-facebook-f soical_icon"></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-twitter soical_icon "></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-google-plus-g soical_icon"></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-instagram soical_icon"></i></a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="vol_item">
+                <div>
+                    <img class="vol_img" src="IMAGE/volunteer-02.jpg" alt="">
+                </div>
+                <div class="vol_head">
+                    <h2>Devin Hart</h2>
+                    <span>Support Staff</span>
+                    <div class="footericons">
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-facebook-f soical_icon"></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-twitter soical_icon "></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-google-plus-g soical_icon"></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-instagram soical_icon"></i></a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="vol_item">
+                <div>
+                    <img class="vol_img" src="IMAGE/volunteer-03.jpg" alt="">
+                </div>
+                <div class="vol_head">
+                    <h2>Stanley Powers</h2>
+                    <span>Support Staff</span>
+                    <div class="footericons">
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-facebook-f soical_icon"></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-twitter soical_icon "></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-google-plus-g soical_icon"></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-instagram soical_icon"></i></a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="vol_item">
+                <div>
+                    <img class="vol_img" src="IMAGE/volunteer-04.jpg" alt="">
+                </div>
+                <div class="vol_head">
+                    <h2>Dustin Stevenson</h2>
+                    <span>Support Staff</span>
+                    <div class="footericons">
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-facebook-f soical_icon"></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-twitter soical_icon "></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-google-plus-g soical_icon"></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-instagram soical_icon"></i></a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="vol_item">
+                <div>
+                    <img class="vol_img" src="IMAGE/volunteer-05.jpg" alt="">
+                </div>
+                <div class="vol_head">
+                    <h2>Jeffrey Johnson</h2>
+                    <span>Support Staff</span>
+                    <div class="footericons">
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-facebook-f soical_icon"></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-twitter soical_icon "></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-google-plus-g soical_icon"></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-instagram soical_icon"></i></a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="vol_item">
+                <div>
+                    <img class="vol_img" src="IMAGE/volunteer-06.jpg" alt="">
+                </div>
+                <div class="vol_head">
+                    <h2>Seth Cole</h2>
+                    <span>Support Staff</span>
+                    <div class="footericons">
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-facebook-f soical_icon"></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-twitter soical_icon "></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-google-plus-g soical_icon"></i></a></div>
+                        <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                    class="fa-brands fa-instagram soical_icon"></i></a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="VOLUNTER">
+        <div class="vol_header">
+            <h2 class="become_head">Become A <span class="VOLUNTER_head">Volunteer</span></h2>
+            <p class="VOL_PARA">If you’re looking for the latest in wireless headphones for your enjoyment and private
+                listening, whether to TV, stereo, home entertainment.
+            </p>
+        </div>
+    </section>
+    <section class="VOLUNTER">
+        <div class="send_us">
+            <input class="input_sub" type="text" placeholder="Name"> <br>
+            <input class="input_sub" type="text" placeholder="Email"> <br>
+            <input class="input_sub" type="number" name="" id="" placeholder="3+4=?"> <br>
+            <input class="input_sub" type="text" placeholder="Subject">
+            <button class="Message_btn">Send Message</button>
+        </div>
+    </section>
+    <section class="VOLUNTER">
+        <div class="main_footer">
+            <div class="footer">
+                <div class="footer_img">
+                    <img src="IMAGE/bottom-logo.png" alt="">
+                </div>
+                <div>
+                    <p>212 Saint James Drive,
+                        Lancaster, Pennsylvania,
+                        17670</p>
+                </div>
+            </div>
+            <div class="footer">
+                <div>
+                    <h4>ABOUT US</h4>
+                </div>
+                <div>
+                    <ul>
+                        <li><a class="anchor_all" href="VOLUNTER.html" target="_self" rel="noopener noreferrer">Who We
+                                Are</a></li>
+                        <li><a class="anchor_all" href="VOLUNTER.html" target="_self" rel="noopener noreferrer">How We
+                                Work</a></li>
+                        <li><a class="anchor_all" href="VOLUNTER.html" target="_self"
+                                rel="noopener noreferrer">Financial</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer">
+                <div>
+                    <h4>Your help</h4>
+                </div>
+                <div>
+                    <ul>
+                        <li><a class="anchor_all" href="VOLUNTER.html" target="_self" rel="noopener noreferrer">Leave a
+                                legancy</a></li>
+                        <li><a class="anchor_all" href="VOLUNTER.html" target="_self" rel="noopener noreferrer">Monthly
+                                giving</a></li>
+                        <li><a class="anchor_all" href="VOLUNTER.html" target="_self" rel="noopener noreferrer">One-Time
+                                Donation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer">
+                <div>
+                    <h4>Our Impact</h4>
+                </div>
+                <div>
+                    <ul>
+                        <li><a class="anchor_all" href="VOLUNTER.html" target="_self" rel="noopener noreferrer">Child
+                                Protection</a></li>
+                        <li><a class="anchor_all" href="VOLUNTER.html" target="_self" rel="noopener noreferrer">Clean
+                                Water</a></li>
+                        <li><a class="anchor_all" href="VOLUNTER.html" target="_self" rel="noopener noreferrer">Disaster
+                                Relife</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="footer_icon">
+                    <h4>FOLLOW US</h4>
+                </div>
+                <div class="footericons">
+                    <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                class="fa-brands fa-facebook-f soical_icon"></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                class="fa-brands fa-twitter soical_icon "></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                class="fa-brands fa-google-plus-g soical_icon"></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="VOLUNTER.html" target="_blank"><i
+                                class="fa-brands fa-instagram soical_icon"></i></a></div>
+                </div>
+            </div>
+
+
+        </div>
+    </section>
+    <section class="VOLUNTER">
+        <div class="footer_bottom">
+            <p>Copyright &#169 Hope 2025. All Rights Reserved.</p>
+        </div>
+    </section>
+</body>
+
+</html>

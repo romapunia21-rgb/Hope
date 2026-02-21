@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/8cd8539bf8.js" crossorigin="anonymous"></script>
+    <style>
+        * {
+            /* border: 1px solid blue; */
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+         .logo_img {
+        width: 100%;
+    }
+    header {
+        width: 100%;
+        height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: fixed;
+        margin-top: 10px;
+        top: 0;
+        z-index: 100;
+    }
+    .navbar {
+        width: 90%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .navbar-ul {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .navbar .logo {
+        width: 30%;
+        max-width: 150px;
+    }
+    .navbar .logo .logo_img {
+        filter: invert(1);
+    }
+    .navlink {
+        width: 45%;
+    }
+    .navbar-ul .navbar-ul-li {
+        list-style: none;
+                color: rebeccapurple;
+
+        font-size: 20px;
+        position: relative;
+        padding: 10px 7px;
+        cursor: pointer;
+    }
+    .navbar-ul .navbar-ul-li a {
+                color: rebeccapurple;
+
+        text-decoration: none;
+    }
+     .DONATE_BUTTON{
+        width: 100px;
+        height: 40px;
+        border-radius: 6px;
+    }
+    @media screen and (min-width:768px) {
+        .hamburg {
+            display: none;
+        }
+    }
+    @media screen and (max-width:768px) {
+        .navlink {
+            display: none;
+        }
+        .hamburg {
+            display: block;
+            color: black;
+             width: 80px;
+            height: 30px;
+        }
+        .DONATE_BUTTON{
+            display: none;
+        }
+    }
+        .contactimg {
+            height: 350px;
+            background-image: url(images/page-title-bg.jpg);
+        }
+
+        .aboutcontact {
+            height: 350px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 50px;
+            color: white;
+        }
+
+        .main_contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+        }
+
+        .Contact-info {
+            width: 400px;
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+            gap: 5px;
+            padding: 10px;
+        }
+
+        .name_email {
+            padding: 3px;
+        }
+
+        ::placeholder {
+            color: rgba(65, 65, 66, 0.829);
+            position: relative;
+            left: 5px;
+        }
+
+        .email {
+            font-size: 20px;
+            color: rgba(21, 21, 21, 0.74);
+        }
+
+        .number {
+            color: rgba(63, 62, 62, 0.728);
+        }
+
+        .send_us {
+            display: flex;
+            flex-direction: column;
+            width: 400px;
+            padding: 10px;
+            gap: 5px;
+        }
+
+        .name {
+            height: 40px;
+            border-radius: 5px;
+            width: 175px;
+            margin: 4px;
+        }
+
+        .Subject {
+            height: 40px;
+            width: 377px;
+            border-radius: 5px;
+        }
+
+        .message {
+            height: 70px;
+            border-radius: 5px;
+            width: 377px;
+        }
+        .Message_btn {
+            background-color: rgba(249, 171, 26, 0.594);
+            height: 40px;
+            width: 140px;
+            border-radius: 7px;
+            font-size: 15px;
+            font-weight: 700;
+        }
+        .Message_btn:hover {
+            color: white;
+            background-color: black;
+        }
+
+        @media screen and (max-width:505px) {
+            .Subject {
+                width: 292px;
+            }
+            .name{
+                width: 278px;
+            }
+            .message {
+                width: 292px;
+            }
+
+            .send_us {
+                width: 315px;
+            }
+        }
+
+        .main_footer {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 10px;
+        }
+
+        .footer {
+            /* height: 100px; */
+            width: 185px;
+        }
+
+        a:hover {
+            color: yellow;
+        }
+
+        .footericons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .soical_icon {
+            padding: 8px;
+            height: 35px;
+        }
+
+        .soical_icon:hover {
+            color: yellow;
+        }
+
+        li {
+            list-style-type: none;
+            display: block;
+        }
+
+        .anchor_all {
+            text-decoration: none;
+            color: black;
+        }
+
+        .footer_bottom {
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+      <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img class="logo_img" src="/7_CONTACT/images/bottom-logo.png" alt="">
+            </div>
+            <div class="navlink">
+                <ul class="navbar-ul">
+                    <li class="navbar-ul-li"><a href="/index.html">Home</a></li>
+                    <li class="navbar-ul-li"><a href="/2_ABOUT HOPE/about.html">About hope</a></li>
+                    <li class="navbar-ul-li"><a href="/3_GALLERY/gallery.html">Gallery</a></li>
+                    <li class="navbar-ul-li"><a href="/4_PAGES/VOLUNTER/VOLUNTER.html">Pages</a></li>
+                    <li class="navbar-ul-li"><a href="/5_blog/BLOG.html">Blog</a></li>
+                    <li class="navbar-ul-li"><a href="/6_CAUSES/CAUSES.html">Causes</a></li>
+                    <li class="navbar-ul-li"><a href="/7_CONTACT/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="hamburg">
+                <a href=""> <i class="fa-solid fa-bars hamburger"></i></a>
+                 <button class="DONATE_BUTTON">Donate</button>
+            </div>
+        </nav>
+    </header>
+    <section class="CONTACT">
+        <div class="contactimg">
+            <div class="aboutcontact">
+                <h1>Contact</h1>
+            </div>
+        </div>
+    </section>
+    <section class="CONTACT">
+        <div class="main_contact-info">
+            <div class="Contact-info">
+                <div>
+                    <h1>Contact <span style="color: #FFD43B;">Info</span></h1>
+                    <p>You have just invested in a new vehicle, the one <br>
+                        of your dreams, and you take it.</p>
+                </div>
+                <div>
+                    <h1 class="email"><i class="fa-solid fa-envelope" style="color: #FFD43B;"></i>Email</h1>
+                    <p class="number">fakeworld@gmail.com</p>
+                </div>
+                <div>
+                    <h1 class="email"><i class="fa-solid fa-phone" style="color: #FFD43B;"></i>Phone</h1>
+                    <p class="number">+1 (954) 363-4689</p>
+                </div>
+                <div>
+                    <h1 class="email"><i class="fa-solid fa-location-dot" style="color: #FFD43B;"></i>Address</h1>
+                    <p class="number">2781 Morningview Lane, <br>
+                        New York, NY 10011</p>
+                </div>
+            </div>
+            <div class="send_us">
+                <h1>Send us your <span style="color: #FFD43B;">Feedback</span></h1>
+                <div class="name_email">
+                    <input class="name" type="text" placeholder="Name">
+                    <input class="name" type="text" placeholder="Email">
+                </div>
+                <div>
+                    <input class="Subject" type="text" placeholder="Subject">
+                </div>
+                <div><input class="message" type="text" placeholder="Message"></div>
+                <button class="Message_btn">Send Message</button>
+            </div>
+        </div>
+    </section>
+    <section class="CONTACT">
+        <div class="main_footer">
+            <div class="footer">
+                <div class="footer_img">
+                    <img src="images/bottom-logo.png" alt="">
+                </div>
+                <div>
+                    <p>212 Saint James Drive,
+                        Lancaster, Pennsylvania,
+                        17670</p>
+                </div>
+            </div>
+            <div class="footer">
+                <div>
+                    <h4>ABOUT US</h4>
+                </div>
+                <div>
+                    <ul>
+                        <li><a class="anchor_all" href="1_contact.html" target="_self" rel="noopener noreferrer">Who We
+                                Are</a></li>
+                        <li><a class="anchor_all" href="1_contact.html" target="_self" rel="noopener noreferrer">How We
+                                Work</a></li>
+                        <li><a class="anchor_all" href="1_contact.html" target="_self"
+                                rel="noopener noreferrer">Financial</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer">
+                <div>
+                    <h4>Your help</h4>
+                </div>
+                <div>
+                    <ul>
+                        <li><a class="anchor_all" href="1_contact.html" target="_self" rel="noopener noreferrer">Leave a
+                                legancy</a></li>
+                        <li><a class="anchor_all" href="1_contact.html" target="_self" rel="noopener noreferrer">Monthly
+                                giving</a></li>
+                        <li><a class="anchor_all" href="1_contact.html" target="_self"
+                                rel="noopener noreferrer">One-Time Donation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer">
+                <div>
+                    <h4>Our Impact</h4>
+                </div>
+                <div>
+                    <ul>
+                        <li><a class="anchor_all" href="1_contact.html" target="_self" rel="noopener noreferrer">Child
+                                Protection</a></li>
+                        <li><a class="anchor_all" href="1_contact.html" target="_self" rel="noopener noreferrer">Clean
+                                Water</a></li>
+                        <li><a class="anchor_all" href="1_contact.html" target="_self"
+                                rel="noopener noreferrer">Disaster Relife</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="footer_icon">
+                    <h4>FOLLOW US</h4>
+                </div>
+                <div class="footericons">
+                    <div class="footer_icons"><a class="anchor_all" href="1_contact.html" target="_blank"><i
+                                class="fa-brands fa-facebook-f soical_icon"></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="1_contact.html" target="_blank"><i
+                                class="fa-brands fa-twitter soical_icon "></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="1_contact.html" target="_blank"><i
+                                class="fa-brands fa-google-plus-g soical_icon"></i></a></div>
+                    <div class="footer_icons"><a class="anchor_all" href="1_contact.html" target="_blank"><i
+                                class="fa-brands fa-instagram soical_icon"></i></a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="CONTACT">
+        <div class="footer_bottom">
+            <p>Copyright &#169 Hope 2025. All Rights Reserved.</p>
+        </div>
+    </section>
+</body>
+
+</html>
